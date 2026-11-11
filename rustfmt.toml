@@ -1,0 +1,9 @@
+# Maximum line width
+max_width = 130
+
+# Make other heuristics follow max_width
+use_small_heuristics = "Max"
+
+# Optional: other common tweaks
+style_edition = "2024"
+newline_style = "Unix"
