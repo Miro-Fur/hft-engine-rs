@@ -2,8 +2,8 @@
 
 The latency-critical path of the Paribu × Binance latency arbitrage, kept free of async runtimes,
 allocation and decimal libraries. A library: the hot thread that uses it, and its bridge to the
-barter engine, live in `paribu-bot` (see the plan in `paribu-bot/docs/hot-path.md`, to be written
-with the integration).
+barter engine, live in `paribu-bot`. The plan, its status and the measurements are in
+`paribu-bot/docs/hot-path.md`.
 
 | Module | What |
 |---|---|
