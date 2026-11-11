@@ -19,6 +19,7 @@ webpki-roots = "1"
 
 [dev-dependencies]
 criterion = { version = "0.5", default-features = false }
+rcgen = "0.14"
 
 [[bench]]
 name = "codecs"

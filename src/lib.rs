@@ -15,6 +15,7 @@ pub mod clock;
 pub mod fixed;
 pub mod http1;
 pub mod json;
+pub mod net;
 pub mod symbols;
 pub mod venue;
 pub mod ws;
