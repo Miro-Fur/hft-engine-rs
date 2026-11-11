@@ -186,7 +186,7 @@ fn main() {
                 let raw = bf::scan_book_ticker(frame.payload).unwrap();
                 let tick = raw.parse(PRICE_SCALE, QTY_SCALE).unwrap();
                 ticks_seen += 1;
-                if tick.update_id % FIRE_EVERY != 0 || in_flight.is_some() {
+                if !tick.update_id.is_multiple_of(FIRE_EVERY) || in_flight.is_some() {
                     allocs_in_ticks += ALLOCS.load(Ordering::Relaxed) - a0;
                     continue;
                 }
